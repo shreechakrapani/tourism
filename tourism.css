@@ -109,3 +109,10 @@
 .detailed-view-card-text-container {
     padding: 16px;
 }
+#sectionFavouritePlaces,
+#sectionTajMahalDetailedView,
+#sectionGoldenTempleDetailedView,
+#sectionMysoreTempleDetailedView,
+#sectionVaranasiTempleDetailedView {
+    display: none;
+}
