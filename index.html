@@ -260,6 +260,26 @@
         </div>
     </div>
     <script type="text/javascript" src="https://d2clawv67efefq.cloudfront.net/ccbp-static-website/js/ccbp-ui-kit.js"></script>
+    <script>
+    function display(sectionId) {
+        const sections = [
+            "sectionHome",
+            "sectionFavouritePlaces",
+            "sectionTajMahalDetailedView",
+            "sectionGoldenTempleDetailedView",
+            "sectionMysoreTempleDetailedView",
+            "sectionVaranasiTempleDetailedView"
+        ];
+
+        sections.forEach(function(id) {
+            document.getElementById(id).style.display = "none";
+        });
+
+        document.getElementById(sectionId).style.display = "block";
+    }
+
+    display("sectionHome");
+</script>
 </body>
 
 </html>
